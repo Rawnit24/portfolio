@@ -121,11 +121,6 @@ export default function Education() {
                   {edu.institution}
                 </div>
               </div>
-
-              {/* Action indicator tag */}
-              <div className="text-left">
-                <div className="w-1.5 h-1.5 rounded-full bg-accent/40 group-hover:bg-accent transition-colors duration-300" />
-              </div>
             </div>
           ))}
         </div>
