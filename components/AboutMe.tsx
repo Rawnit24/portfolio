@@ -8,7 +8,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 gsap.registerPlugin(ScrollTrigger)
 
 const stats = [
-  { value: '4', label: 'Professional Internships', desc: 'Outlier, Tracalogic, ATG, Roku' },
+  { value: '3', label: 'Professional Internships', desc: 'Outlier, Tracalogic, ATG' },
   { value: 'AI & 3D', label: 'Systems Developed', desc: 'Digital twin simulations' },
   { value: 'Game', label: 'Game Development', desc: 'B.Tech CSE Specialization' },
   { value: 'React • Three.js • WebGL', label: 'Interactive 3D Applications', desc: 'Digital twin rendering' },

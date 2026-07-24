@@ -58,19 +58,6 @@ const timelineData: TimelineEntry[] = [
     certButtonLabel: 'View Reference Letter',
     certImagePath: '/certificates/atg-reference-letter.png',
   },
-  {
-    company: 'ROKU Digital Inc.',
-    role: 'Digital Marketing Intern',
-    period: 'Apr 2024 – May 2024',
-    type: 'Remote',
-    details: [
-      'Administered structured data handling protocols to organise operational datasets and campaign metrics efficiently.',
-      'Generated accurate technical reports and maintained comprehensive digital records to ensure seamless data accessibility.',
-      'Optimised team workflow organisation by managing content schedules and structuring documentation pipelines.',
-    ],
-    certButtonLabel: 'View Certificate',
-    certImagePath: '/certificates/roku-internship.png',
-  },
 ]
 
 export default function Timeline() {
